@@ -1,0 +1,12 @@
+.git
+.claude
+node_modules
+dist
+src/generated
+scripts
+*.md
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
